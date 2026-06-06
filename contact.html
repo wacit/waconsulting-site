@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Warren Anderson Consulting</title>
+<meta name="description" content="Get in touch with Warren Anderson Consulting for IT consulting, Microsoft 365, Intune, endpoint management, or AI solutions.">
+<link rel="icon" type="image/jpeg" href="images/waclogo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>Trusted IT Consulting &middot; Microsoft 365 Expertise &middot; AI-Ready Solutions</span>
+    <a href="mailto:warren@waconsulting.us" class="topbar-link">warren@waconsulting.us</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <img src="images/waclogo.jpeg" alt="Warren Anderson Consulting" class="brand-logo">
+    </a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="ai-solutions.html">AI Solutions</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary nav-cta">Get a Quote</a>
+    <button class="mobile-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container page-hero-inner">
+    <span class="eyebrow">Contact</span>
+    <h1>Let's Start a <em style="font-style:italic;color:var(--color-gold);">Conversation</em>.</h1>
+    <p>The first call is always free and always direct. Tell me what you're working on, what's not working today, or what you're thinking about for the future &mdash; I'll reply within one business day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <aside class="contact-info-card">
+        <h3>Get in Touch Directly</h3>
+        <p>Prefer email or a quick call? Here's how to reach me outside the form.</p>
+
+        <div class="contact-method">
+          <div class="contact-method-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <strong>Email</strong>
+            <a href="mailto:warren@waconsulting.us">warren@waconsulting.us</a>
+          </div>
+        </div>
+
+        <div class="contact-method">
+          <div class="contact-method-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <strong>Location</strong>
+            <span>Omaha, Nebraska<br>Serving clients nationwide</span>
+          </div>
+        </div>
+
+        <div class="contact-method">
+          <div class="contact-method-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <strong>Response Time</strong>
+            <span>Within one business day</span>
+          </div>
+        </div>
+
+        <div class="contact-method" style="margin-bottom: 0;">
+          <div class="contact-method-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          </div>
+          <div>
+            <strong>Specialties</strong>
+            <span>Microsoft 365 &middot; Intune &middot; AI Solutions</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="contact-form-wrap">
+        <h3>Send a Project Inquiry</h3>
+        <p>Tell me a bit about your organization and what you're looking for. I'll follow up to schedule a call.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" autocomplete="organization">
+          </div>
+
+          <div class="form-field">
+            <label for="service">What are you interested in?</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option value="Assessment & Strategy">Assessment &amp; Strategy</option>
+              <option value="Microsoft 365 Migration">Microsoft 365 Migration</option>
+              <option value="Endpoint / Intune">Endpoint Management / Intune</option>
+              <option value="Security & Identity">Security &amp; Identity</option>
+              <option value="Infrastructure & Virtualization">Infrastructure &amp; Virtualization</option>
+              <option value="Managed Services / Tier 2-3 Support">Managed Services / Tier 2-3 Support</option>
+              <option value="AI Solutions">AI Solutions</option>
+              <option value="Not sure yet">Not sure yet &mdash; let's discuss</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Tell me about your current environment, what's not working, or what you're trying to accomplish..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">Send Inquiry &rarr;</button>
+
+          <p class="form-note">Submitting this form will open your email client with the message pre-filled. You can also email <a href="mailto:warren@waconsulting.us">warren@waconsulting.us</a> directly.</p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="images/waclogo.jpeg" alt="Warren Anderson Consulting" class="footer-logo">
+      <p>Enterprise IT consulting &amp; small-scale AI solutions. Serving businesses across the Midwest and remotely nationwide.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="services.html#assessment">Assessment &amp; Strategy</a></li>
+        <li><a href="services.html#migration">M365 Migration</a></li>
+        <li><a href="services.html#endpoint">Endpoint Management</a></li>
+        <li><a href="services.html#security">Security &amp; Identity</a></li>
+        <li><a href="ai-solutions.html">AI Solutions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:warren@waconsulting.us">warren@waconsulting.us</a></li>
+        <li>Omaha, Nebraska</li>
+        <li>Serving clients nationwide</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>&copy; <span id="year"></span> Warren Anderson Consulting LLC. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
